@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Sarthak Space — Full Stack Web Developer crafting bold, high-performance digital experiences. Let's build something extraordinary."
+    />
+    <meta
+      name="keywords"
+      content="full stack developer, web developer, portfolio, Sarthak, frontend, backend, React, Node.js"
+    />
+    <meta name="author" content="Sarthak" />
+    <title>Sarthak Space — Full Stack Web Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- SVG Noise Filter (inline) -->
+    <svg style="position: absolute; width: 0; height: 0">
+      <filter id="noiseFilter">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.65"
+          numOctaves="3"
+          stitchTiles="stitch"
+        />
+        <feColorMatrix type="saturate" values="0" />
+        <feBlend in="SourceGraphic" mode="multiply" />
+      </filter>
+    </svg>
+  </head>
+  <body>
+    <!-- Cursor glow effect -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+      <a href="#" class="logo" id="logo">
+        <span class="logo-dot">✦</span> SARTHAK SPACE
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#hero" class="nav-link" id="nav-home">HOME</a>
+        <a href="#about" class="nav-link" id="nav-about">ABOUT</a>
+        <a href="#projects" class="nav-link" id="nav-projects">PROJECTS</a>
+        <a href="#contact" class="nav-link" id="nav-contact">CONTACT</a>
+      </nav>
+      <a href="#contact" class="hire-btn" id="hire-btn">
+        // HIRE ME <span class="hire-btn-icon">⊕</span>
+      </a>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="hero" id="hero">
+      <!-- Decorative scattered icons (asymmetric placement per brand guidelines) -->
+      <span class="decorative-icon icon-cross deco-1">×</span>
+      <span class="decorative-icon icon-star deco-2">✦</span>
+      <span class="decorative-icon icon-cross deco-3">×</span>
+      <span class="decorative-icon icon-star deco-4">✦</span>
+      <span class="decorative-icon icon-diamond deco-5">◆</span>
+      <span class="decorative-icon icon-cross deco-6">×</span>
+
+      <!-- Giant Typography (centered) -->
+      <div class="hero-text-wrapper">
+        <h1 class="hero-title" id="hero-title">
+          <span class="hero-line hero-line-1" data-text="FULL STACK"
+            >FULL STACK</span
+          >
+          <span class="hero-line hero-line-2" data-text="DEVELOPER"
+            >DEVELOPER</span
+          >
+        </h1>
+      </div>
+
+      <!-- Ghost Text (behind robot) -->
+      <div class="ghost-text-wrapper">
+        <h1 class="ghost-title">
+          <span class="ghost-line ghost-line-1">FULL STACK</span>
+          <span class="ghost-line ghost-line-2">DEVELOPER</span>
+        </h1>
+      </div>
+
+      <!-- 3D Model Container — ready for Spline -->
+      <div class="spline-container spline-active" id="spline-container">
+        <canvas id="canvas3d" style="width: 100%; height: 100%"></canvas>
+      </div>
+
+      <!-- Bottom Left Description -->
+      <div class="hero-description" id="hero-description">
+        <p>
+          // I'M SARTHAK — A FULL STACK WEB DEVELOPER<br />
+          BUILDING FAST, SCALABLE, AND BEAUTIFUL<br />
+          DIGITAL EXPERIENCES FROM FRONT TO BACK.
+        </p>
+      </div>
+
+      <!-- Spline Watermark Hide Box -->
+      <div class="watermark-hider"></div>
+    </main>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <span class="decorative-icon icon-cross deco-section-1">×</span>
+      <span class="decorative-icon icon-star deco-section-2">✦</span>
+      <div class="container section-inner">
+        <h2 class="section-title fade-up">OVERVIEW</h2>
+        <div class="about-grid fade-up">
+          <div class="about-text">
+            <p>
+              I specialize in blurring the line between robust engineering and
+              hyper-premium digital aesthetics. With years of full stack
+              experience, I build systems that are as scalable in the backend as
+              they are visually striking in the frontend.
+            </p>
+            <p>
+              My expertise spans modern JavaScript ecosystems, high-performance
+              APIs, and interactive 3D web experiences.
+            </p>
+          </div>
+          <div class="about-stats">
+            <div class="stat-item">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">YEARS EXP.</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">PROJECTS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">COMMITMENT</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container section-inner">
+        <h2 class="section-title fade-up">SELECTED WORK</h2>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <a href="#" class="project-card fade-up">
+            <div class="project-image">
+              <img
+                src="images/enterprise_saas.png"
+                alt="Enterprise SaaS Dashboard"
+                class="project-img"
+              />
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">ENTERPRISE SAAS</h3>
+              <p class="project-tags">REACT // NODE.JS // AWS</p>
+            </div>
+          </a>
+          <!-- Project 2 -->
+          <a href="#" class="project-card fade-up">
+            <div class="project-image">
+              <img
+                src="images/fintech_dashboard.png"
+                alt="Fintech Dashboard"
+                class="project-img"
+              />
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">FINTECH DASHBOARD</h3>
+              <p class="project-tags">NEXT.JS // TRPC // TAILWIND</p>
+            </div>
+          </a>
+          <!-- Project 3 -->
+          <a href="#" class="project-card fade-up">
+            <div class="project-image">
+              <img
+                src="images/creative_agency.png"
+                alt="Creative Agency Website"
+                class="project-img"
+              />
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">CREATIVE AGENCY</h3>
+              <p class="project-tags">THREE.JS // GSAP // VITE</p>
+            </div>
+          </a>
+          <!-- Project 4 -->
+          <a href="#" class="project-card fade-up">
+            <div class="project-image">
+              <img
+                src="images/ecommerce_platform.png"
+                alt="E-Commerce Platform"
+                class="project-img"
+              />
+            </div>
+            <div class="project-info">
+              <h3 class="project-title">E-COMMERCE PLATFORM</h3>
+              <p class="project-tags">VUE // EXPRESS // POSTGRES</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Footer Section -->
+    <section class="section" id="contact">
+      <span class="decorative-icon icon-diamond deco-section-3">◆</span>
+      <span class="decorative-icon icon-cross deco-section-4">×</span>
+      <div class="container section-inner contact-inner">
+        <h2 class="section-title fade-up">LET'S TALK</h2>
+        <div class="contact-card fade-up">
+          <p class="contact-desc">
+            Currently open to new opportunities and full-time roles. Let's
+            create something extraordinary together.
+          </p>
+          <a href="mailto:hello@sarthak.space" class="contact-email"
+            >HELLO@SARTHAK.SPACE</a
+          >
+
+          <div class="social-links">
+            <a href="#" class="social-link">GITHUB</a>
+            <a href="#" class="social-link">LINKEDIN</a>
+            <a href="#" class="social-link">TWITTER</a>
+          </div>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <div class="footer-left">
+          <span>© 2026 SARTHAK SPACE</span>
+        </div>
+        <div
+          class="footer-right"
+          onclick="window.scrollTo(0, 0)"
+          style="cursor: pointer"
+        >
+          <div class="scroll-indicator">
+            <svg
+              class="rotating-text"
+              viewBox="0 0 100 100"
+              width="80"
+              height="80"
+            >
+              <path
+                id="circlePath"
+                d="M 50, 50 m -35, 0 a 35,35 0 1,1 70,0 a 35,35 0 1,1 -70,0"
+                fill="transparent"
+              ></path>
+              <text>
+                <textPath
+                  href="#circlePath"
+                  startOffset="0%"
+                  fill="currentColor"
+                  font-family="monospace"
+                  font-size="10.5px"
+                  letter-spacing="4px"
+                >
+                  SCROLL TO TOP ✦ SCROLL TO TOP ✦
+                </textPath>
+              </text>
+            </svg>
+            <span class="globe-icon-center">🌐</span>
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <script src="script.js"></script>
+    <script type="module">
+      import { Application } from "https://esm.sh/@splinetool/runtime";
+
+      const canvas = document.getElementById("canvas3d");
+      const spline = new Application(canvas);
+      spline
+        .load("https://prod.spline.design/22DlAwq9Pj9Yfd1T/scene.splinecode")
+        .then(() => console.log("Scene loaded!"));
+    </script>
+  </body>
+</html>
